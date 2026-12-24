@@ -1,0 +1,22 @@
+node_modules/
+dist/
+*.zip
+store-assets/raw/
+store-assets/app-store/
+store-assets/__pycache__/
+__pycache__/
+
+# Signing secrets — NEVER commit
+release-keys/
+*.jks
+*.keystore
+*.p8
+*.pem
+*.p12
+
+# Build outputs
+ios/App/build/
+build/
+*.aab
+*.apk
+*.ipa

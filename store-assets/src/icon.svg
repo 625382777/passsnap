@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1324"/>
+      <stop offset="55%" stop-color="#112240"/>
+      <stop offset="100%" stop-color="#0d3b3e"/>
+    </linearGradient>
+    <linearGradient id="emerald" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+
+  <!-- Soft radial glow -->
+  <circle cx="512" cy="490" r="390" fill="#10b981" opacity="0.12"/>
+
+  <!-- Portrait photo card -->
+  <rect x="242" y="202" width="540" height="620" rx="46" fill="url(#cardBg)" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="6"/>
+
+  <!-- Portrait bust silhouette -->
+  <clipPath id="cardClip">
+    <rect x="242" y="202" width="540" height="620" rx="46"/>
+  </clipPath>
+  <g clip-path="url(#cardClip)">
+    <!-- Shoulders / suit -->
+    <path d="M270 830 C282 650, 382 606, 512 606 C642 606, 742 650, 754 830 Z" fill="#1e293b"/>
+    <path d="M448 606 L512 728 L576 606 Z" fill="#f8fafc"/>
+    <path d="M498 634 L526 634 L520 718 L512 732 L504 718 Z" fill="#0ea5e9"/>
+    <!-- Neck -->
+    <rect x="468" y="534" width="88" height="92" rx="34" fill="#334155"/>
+    <!-- Head oval -->
+    <ellipse cx="512" cy="420" rx="112" ry="140" fill="#1e293b"/>
+    <ellipse cx="512" cy="434" rx="94" ry="118" fill="#334155"/>
+    <!-- Subtle studio highlight on silhouette -->
+    <ellipse cx="486" cy="396" rx="42" ry="52" fill="#475569" opacity="0.5"/>
+  </g>
+
+  <!-- Biometric viewfinder corner brackets -->
+  <g stroke="url(#emerald)" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M180 286 L180 156 L310 156"/>
+    <path d="M714 156 L844 156 L844 286"/>
+    <path d="M180 738 L180 868 L310 868"/>
+    <path d="M714 868 L844 868 L844 738"/>
+  </g>
+
+  <!-- Verified biometric compliance check badge -->
+  <circle cx="770" cy="760" r="96" fill="url(#emerald)" stroke="#0b1324" stroke-width="18"/>
+  <path d="M726 762 L758 794 L818 728" fill="none" stroke="#042016" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
