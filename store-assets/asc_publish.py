@@ -47,18 +47,18 @@ EU_TERRITORIES = {
 
 APP_INFO_LOCS = {
     "en-US": {
-        "name": "PassSnap: Passport & ID Photo",
+        "name": "Passport & ID Photo - PassSnap",
         "subtitle": "2x2 Visa Size, Cutout & 4x6",
         "privacyPolicyUrl": PRIVACY_URL,
     },
     "zh-Hans": {
-        "name": "PassSnap: 护照签证证件照制作",
-        "subtitle": "智能抠图换底色与6寸冲印排版",
+        "name": "证件照与护照签证寸照制作 - PassSnap",
+        "subtitle": "一寸二寸抠图换底色与6寸冲印排版",
         "privacyPolicyUrl": PRIVACY_URL,
     },
     "zh-Hant": {
-        "name": "PassSnap: 護照簽證證件照製作",
-        "subtitle": "智慧去背換底色與4x6超商排版",
+        "name": "證件照與護照簽證大頭照製作 - PassSnap",
+        "subtitle": "兩吋去背換底色與4x6超商沖印排版",
         "privacyPolicyUrl": PRIVACY_URL,
     },
 }
@@ -75,13 +75,13 @@ VER_LOCS = {
 KEY FEATURES (FREE FOREVER)
 • 35+ Official Country Specs: US Passport/Visa (2×2 in / 51×51 mm), Japan Passport/Residence Card (35×45 & 30×40 mm), China Passport/ID (33×48 mm), Taiwan (35×45 mm), Hong Kong SAR (40×50 mm), UK, Schengen EU, Canada, Australia, Korea, Singapore, India & custom millimeters.
 • On-Device Apple Vision Cutout & Biometric Guide: Align crown-to-chin height and eye level inside the live oval guide, remove cluttered room backgrounds cleanly onto Pure White, and export unwatermarked single ID photos free.
-• 5-Point Compliance Check: Verify >=300 DPI resolution, head proportion, centering, lighting symmetry, and backdrop suitability before submitting.
+• 5-Point Compliance Check: Verify 300+ DPI resolution, head proportion, centering, lighting symmetry, and backdrop suitability before submitting.
 
 OPTIONAL PASSSNAP STUDIO PRO ($1.99 ONE-TIME PURCHASE)
 Save $15 compared to a single $16.99 retail photo print, with zero recurring subscriptions:
 • 300-DPI Multi-Photo Print Sheets: Tile 2 to 15 photos cleanly onto 4×6" (10×15 cm), Japan L-Size (89×127 mm), 5×7", or A4 sheets with scissor trim marks for low-cost pharmacy or convenience-store printing.
 • Full Official Backdrops & Custom Color: Passport Blue, Sky Blue, Official Red, UK/EU Light Grey, Off-White Cream, plus any custom hex tint.
-• Exact e-Visa KB Compressor: Precision binary-search JPEG encoder for DS-160 (<=240 KB), <=100 KB, and <=50 KB portals.
+• Exact e-Visa KB Compressor: Precision binary-search JPEG encoder for DS-160 (under 240 KB), under 100 KB, and under 50 KB portals.
 • Unlimited Family Vault: Save unlimited personal and family portrait profiles locally to re-crop for any country later.
 
 Disclaimer: PassSnap crops and formats user portrait photos strictly to published sizing rules; final photo acceptance rests with the issuing authority.""",
@@ -99,7 +99,7 @@ Disclaimer: PassSnap crops and formats user portrait photos strictly to publishe
 可选升级 PassSnap Studio Pro（$1.99 一次性买断，无订阅）
 • 300 DPI 多图冲印排版：自动排满 6 寸（4×6 英寸）、日本 L 判 (89×127mm)、5×7 与 A4 相纸，附裁剪角标，便利店几块钱印一整版。
 • 全套官方证件底色：证件蓝、天蓝、证件红、欧标浅灰、米白及自定义色号。
-• DS-160 / 电子签证精确字节压缩：精准控档至 <=240 KB、<=100 KB 或 <=50 KB，网申一次通过。
+• DS-160 / 电子签证精确字节压缩：精准控档至 240 KB 以内、100 KB 以内或 50 KB 以内，网申一次通过。
 • 无限家庭底片库：本地保存家人与本人底片档案，日后换办任意国家签证直接套用无需重拍。""",
     },
     "zh-Hant": {
@@ -115,7 +115,7 @@ Disclaimer: PassSnap crops and formats user portrait photos strictly to publishe
 選購升級 PassSnap Studio Pro（$1.99 一次性買斷，絕無訂閱）
 • 300 DPI 超商多圖沖印排版：支援 4×6 吋、日本 L 判 (89×127mm)、5×7 與 A4 版面含裁切線，超商列印一張只要銅板價。
 • 全套官方背景色與自訂色碼：證件藍、天藍、證件紅、歐規淺灰、米白底與任選色碼。
-• 線上申辦精準壓縮器：針對 DS-160 (<=240 KB) 與各國官網限制精準壓縮至 <=100 KB / 50 KB。
+• 線上申辦精準壓縮器：針對 DS-160 (240 KB 以內) 與各國官網限制精準壓縮至 100 KB / 50 KB 以內。
 • 親友無限底片庫：離線儲存親友大頭照設定，下次更換簽證規格直接套用即可匯出。""",
     },
 }
@@ -148,7 +148,7 @@ PassSnap is a 100% offline passport, visa, and ID photo formatting utility (ages
 - Free users can remove clutter onto Pure White backdrop and tap "Save Single ID Photo (Free)" to export an unwatermarked full-resolution ID photo.
 
 3. In-App Purchase Testing Guide (com.luckstone.passsnap.pro - $1.99 One-Time Non-Consumable):
-- Tap the gold "✨ Pro" pill at top-right (or select Passport Blue / Official Red backdrop, tap "DS-160 / e-Visa <=240 KB", tap "Export 300-DPI Print Sheet (Pro)" in the 4x6 Print tab, or save a 2nd Vault profile) to open the StoreKit 2 paywall.
+- Tap the gold "✨ Pro" pill at top-right (or select Passport Blue / Official Red backdrop, tap the "DS-160 / e-Visa" KB button, tap "Export 300-DPI Print Sheet (Pro)" in the 4x6 Print tab, or save a 2nd Vault profile) to open the StoreKit 2 paywall.
 - Complete sandbox purchase ("Unlock Pro Forever") or tap "Restore Purchases" to verify unlocking 300-DPI 4x6/L-Size/A4 sheet exports, official color backdrops, exact KB compression, and unlimited saved Vault profiles.
 
 Thank you!"""
